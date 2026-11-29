@@ -7,25 +7,25 @@
   "end_utc": "2026-11-30T05:00:00Z",
   "fair_yes": 0.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1655.65,
+  "spot": 1647.55,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-11-28T05:38:44Z",
-    "taipei": "2026-11-28T13:38:44+08:00",
-    "epoch": 1795844324.616189
+    "utc": "2026-11-29T05:43:06Z",
+    "taipei": "2026-11-29T13:43:06+08:00",
+    "epoch": 1795930986.804683
   },
-  "sigma": 0.699768757795006,
+  "sigma": 0.681563189658351,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.005406,
+  "T_years": 0.002658,
   "fomc_in_window": false,
   "base_rate": 0.0,
-  "base_rate_samples": 998,
+  "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-reach-2300-november-23-29-2026.json",
-  "date_taipei": "2026-11-28",
+  "date_taipei": "2026-11-29",
   "ts": {
-    "utc": "2026-11-28T05:39:15Z",
-    "taipei": "2026-11-28T13:39:15+08:00",
-    "epoch": 1795844355.581541
+    "utc": "2026-11-29T05:43:39Z",
+    "taipei": "2026-11-29T13:43:39+08:00",
+    "epoch": 1795931019.354933
   }
 }

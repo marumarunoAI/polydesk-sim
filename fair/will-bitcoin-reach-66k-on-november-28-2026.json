@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 66000.0,
   "end_utc": "2026-11-29T05:00:00Z",
-  "fair_yes": 0.000748,
+  "fair_yes": 0.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 59735.65,
+  "spot": 59476.16,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-11-28T05:38:43Z",
-    "taipei": "2026-11-28T13:38:43+08:00",
-    "epoch": 1795844323.947753
+    "utc": "2026-11-29T05:43:06Z",
+    "taipei": "2026-11-29T13:43:06+08:00",
+    "epoch": 1795930986.094236
   },
-  "sigma": 0.5728804038696652,
+  "sigma": 0.5596589128286501,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.002666,
+  "T_years": 0.0,
   "fomc_in_window": false,
   "base_rate": 0.003,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-66k-on-november-28-2026.json",
-  "date_taipei": "2026-11-28",
+  "date_taipei": "2026-11-29",
   "ts": {
-    "utc": "2026-11-28T05:39:00Z",
-    "taipei": "2026-11-28T13:39:00+08:00",
-    "epoch": 1795844340.094579
+    "utc": "2026-11-29T05:43:23Z",
+    "taipei": "2026-11-29T13:43:23+08:00",
+    "epoch": 1795931003.41329
   }
 }
