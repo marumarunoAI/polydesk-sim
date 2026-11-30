@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 1800.0,
   "end_utc": "2026-12-02T17:00:00Z",
-  "fair_yes": 0.086141,
+  "fair_yes": 0.096854,
   "model": "N(d2)",
-  "spot": 1647.55,
+  "spot": 1674.87,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-11-29T05:43:06Z",
-    "taipei": "2026-11-29T13:43:06+08:00",
-    "epoch": 1795930986.804683
+    "utc": "2026-11-30T05:40:33Z",
+    "taipei": "2026-11-30T13:40:33+08:00",
+    "epoch": 1796017233.987791
   },
-  "sigma": 0.681563189658351,
+  "sigma": 0.6886667116817978,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.009507,
+  "T_years": 0.006772,
   "fomc_in_window": false,
-  "base_rate": 0.0723,
-  "base_rate_samples": 996,
+  "base_rate": 0.0863,
+  "base_rate_samples": 997,
   "inputs_unavailable": [],
   "blind_file": "blind/ethereum-above-1800-on-december-2-2026.json",
-  "date_taipei": "2026-11-29",
+  "date_taipei": "2026-11-30",
   "ts": {
-    "utc": "2026-11-29T05:43:06Z",
-    "taipei": "2026-11-29T13:43:06+08:00",
-    "epoch": 1795930986.989849
+    "utc": "2026-11-30T05:40:34Z",
+    "taipei": "2026-11-30T13:40:34+08:00",
+    "epoch": 1796017234.163342
   }
 }
