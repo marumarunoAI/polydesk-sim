@@ -19,16 +19,34 @@
   "end_utc": "2026-12-05T17:00:00Z",
   "cancel_at_epoch": 1796490000.0,
   "is_test": false,
-  "seen_trades": {},
-  "queue_ahead": 0,
+  "seen_trades": {
+    "0x933a49f53400441050eb89d54cc787f1ea1650f9e4b1c87a74da40a1fc5006a5|76326700361134649805794501636376299998233819770545665589424160640948640685714|0.1699999983|23.529412|BUY": 1,
+    "0x21fb8739aecc61f4fe6bbaffac16efe148d4ad1fd035e11b7d9a0d51df8798a9|76326700361134649805794501636376299998233819770545665589424160640948640685714|0.1699999983|5.882353|BUY": 1,
+    "0xbadf2c20b96017e7d4af449195890f61e45bb127455257ece229af8eaf0231f7|73132797783358736275741463593999758165293726380965036538179211628005025750669|0.9396241503|532.12765|BUY": 1
+  },
+  "queue_ahead": 0.0,
   "initial_queue": 0,
-  "status": "open",
-  "filled_shares": 0.0,
-  "fill_cost": 0.0,
+  "status": "filled",
+  "filled_shares": 27.4,
+  "fill_cost": 4.11,
   "fee_paid": 0.0,
   "fee_rate_maker": 0.0,
   "fee_source": "https://docs.polymarket.com/programs/fee-and-rebate-changes-november-2026",
   "maker_rebate_rate": 0.0,
-  "last_checked_epoch": null,
-  "fills": []
+  "last_checked_epoch": 1796103523.146355,
+  "fills": [
+    {
+      "at": {
+        "utc": "2026-12-01T05:38:43Z",
+        "taipei": "2026-12-01T13:38:43+08:00",
+        "epoch": 1796103523.146355
+      },
+      "shares": 27.4,
+      "price": 0.15,
+      "basis": {
+        "trades_through": 532.12765,
+        "trades_at_limit_after_queue": 0.0
+      }
+    }
+  ]
 }

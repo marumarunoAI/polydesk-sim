@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 6000.0,
   "end_utc": "2027-04-01T04:00:00Z",
-  "fair_yes": 0.000783,
+  "fair_yes": 0.000428,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1674.87,
+  "spot": 1698.2,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-11-30T05:40:33Z",
-    "taipei": "2026-11-30T13:40:33+08:00",
-    "epoch": 1796017233.987791
+    "utc": "2026-12-01T05:37:58Z",
+    "taipei": "2026-12-01T13:37:58+08:00",
+    "epoch": 1796103478.453719
   },
-  "sigma": 0.6573,
+  "sigma": 0.6225999999999999,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.334055,
+  "T_years": 0.331321,
   "fomc_in_window": true,
   "base_rate": 0.0,
-  "base_rate_samples": 878,
+  "base_rate_samples": 879,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-hit-6k-by-march-31-2027.json",
-  "date_taipei": "2026-11-30",
+  "date_taipei": "2026-12-01",
   "ts": {
-    "utc": "2026-11-30T05:41:03Z",
-    "taipei": "2026-11-30T13:41:03+08:00",
-    "epoch": 1796017263.079421
+    "utc": "2026-12-01T05:38:27Z",
+    "taipei": "2026-12-01T13:38:27+08:00",
+    "epoch": 1796103507.75205
   }
 }

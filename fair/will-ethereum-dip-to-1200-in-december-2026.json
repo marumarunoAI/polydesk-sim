@@ -1,0 +1,31 @@
+{
+  "slug": "will-ethereum-dip-to-1200-in-december-2026",
+  "kind": "reach",
+  "asset": "ETH",
+  "direction": "down",
+  "level": 1200.0,
+  "end_utc": "2027-01-01T05:00:00Z",
+  "fair_yes": 0.055542,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 1698.2,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-01T05:37:58Z",
+    "taipei": "2026-12-01T13:37:58+08:00",
+    "epoch": 1796103478.453719
+  },
+  "sigma": 0.6225999999999999,
+  "sigma_source": "deribit_dvol (FOMC in window)",
+  "T_years": 0.084859,
+  "fomc_in_window": true,
+  "base_rate": 0.1744,
+  "base_rate_samples": 969,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-ethereum-dip-to-1200-in-december-2026.json",
+  "date_taipei": "2026-12-01",
+  "ts": {
+    "utc": "2026-12-01T05:38:20Z",
+    "taipei": "2026-12-01T13:38:20+08:00",
+    "epoch": 1796103500.636615
+  }
+}

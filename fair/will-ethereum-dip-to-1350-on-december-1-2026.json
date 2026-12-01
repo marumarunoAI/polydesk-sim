@@ -1,0 +1,31 @@
+{
+  "slug": "will-ethereum-dip-to-1350-on-december-1-2026",
+  "kind": "reach",
+  "asset": "ETH",
+  "direction": "down",
+  "level": 1350.0,
+  "end_utc": "2026-12-02T05:00:00Z",
+  "fair_yes": 0.0,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 1698.2,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-01T05:37:58Z",
+    "taipei": "2026-12-01T13:37:58+08:00",
+    "epoch": 1796103478.453719
+  },
+  "sigma": 0.6984558601351483,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.002668,
+  "fomc_in_window": false,
+  "base_rate": 0.003,
+  "base_rate_samples": 999,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-ethereum-dip-to-1350-on-december-1-2026.json",
+  "date_taipei": "2026-12-01",
+  "ts": {
+    "utc": "2026-12-01T05:38:22Z",
+    "taipei": "2026-12-01T13:38:22+08:00",
+    "epoch": 1796103502.752942
+  }
+}

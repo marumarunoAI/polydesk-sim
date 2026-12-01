@@ -1,0 +1,31 @@
+{
+  "slug": "will-bitcoin-dip-to-55k-on-december-1-2026",
+  "kind": "reach",
+  "asset": "BTC",
+  "direction": "down",
+  "level": 55000.0,
+  "end_utc": "2026-12-02T05:00:00Z",
+  "fair_yes": 0.001409,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 60467.06,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-01T05:37:57Z",
+    "taipei": "2026-12-01T13:37:57+08:00",
+    "epoch": 1796103477.730068
+  },
+  "sigma": 0.5746877714968512,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.002668,
+  "fomc_in_window": false,
+  "base_rate": 0.006,
+  "base_rate_samples": 999,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-bitcoin-dip-to-55k-on-december-1-2026.json",
+  "date_taipei": "2026-12-01",
+  "ts": {
+    "utc": "2026-12-01T05:38:07Z",
+    "taipei": "2026-12-01T13:38:07+08:00",
+    "epoch": 1796103487.276463
+  }
+}
