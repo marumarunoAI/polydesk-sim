@@ -1,0 +1,31 @@
+{
+  "slug": "bitcoin-above-64k-on-december-8-2026",
+  "kind": "above",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 64000.0,
+  "end_utc": "2026-12-08T17:00:00Z",
+  "fair_yes": 0.19268,
+  "model": "N(d2)",
+  "spot": 60044.33,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-02T05:37:14Z",
+    "taipei": "2026-12-02T13:37:14+08:00",
+    "epoch": 1796189834.098934
+  },
+  "sigma": 0.5774312762984158,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.017737,
+  "fomc_in_window": false,
+  "base_rate": 0.1249,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/bitcoin-above-64k-on-december-8-2026.json",
+  "date_taipei": "2026-12-02",
+  "ts": {
+    "utc": "2026-12-02T05:37:14Z",
+    "taipei": "2026-12-02T13:37:14+08:00",
+    "epoch": 1796189834.9514
+  }
+}

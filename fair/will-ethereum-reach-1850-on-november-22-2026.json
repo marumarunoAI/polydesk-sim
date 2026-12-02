@@ -7,25 +7,25 @@
   "end_utc": "2026-11-23T05:00:00Z",
   "fair_yes": 0.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1698.2,
+  "spot": 1673.25,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-01T05:37:58Z",
-    "taipei": "2026-12-01T13:37:58+08:00",
-    "epoch": 1796103478.453719
+    "utc": "2026-12-02T05:37:14Z",
+    "taipei": "2026-12-02T13:37:14+08:00",
+    "epoch": 1796189834.815791
   },
-  "sigma": 0.6984558601351483,
+  "sigma": 0.699550291567765,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
-  "base_rate": 0.027,
+  "base_rate": 0.017,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-reach-1850-on-november-22-2026.json",
-  "date_taipei": "2026-12-01",
+  "date_taipei": "2026-12-02",
   "ts": {
-    "utc": "2026-12-01T05:38:30Z",
-    "taipei": "2026-12-01T13:38:30+08:00",
-    "epoch": 1796103510.926337
+    "utc": "2026-12-02T05:37:49Z",
+    "taipei": "2026-12-02T13:37:49+08:00",
+    "epoch": 1796189869.481813
   }
 }
