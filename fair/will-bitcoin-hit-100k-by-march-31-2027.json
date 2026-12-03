@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 100000.0,
   "end_utc": "2027-04-01T04:00:00Z",
-  "fair_yes": 0.053468,
+  "fair_yes": 0.08105,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 60044.33,
+  "spot": 57734.01,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-02T05:37:14Z",
-    "taipei": "2026-12-02T13:37:14+08:00",
-    "epoch": 1796189834.098934
+    "utc": "2026-12-03T05:39:07Z",
+    "taipei": "2026-12-03T13:39:07+08:00",
+    "epoch": 1796276347.832997
   },
-  "sigma": 0.4608,
+  "sigma": 0.5516,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.328582,
+  "T_years": 0.325839,
   "fomc_in_window": true,
-  "base_rate": 0.0795,
-  "base_rate_samples": 880,
+  "base_rate": 0.0579,
+  "base_rate_samples": 881,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-hit-100k-by-march-31-2027.json",
-  "date_taipei": "2026-12-02",
+  "date_taipei": "2026-12-03",
   "ts": {
-    "utc": "2026-12-02T05:37:28Z",
-    "taipei": "2026-12-02T13:37:28+08:00",
-    "epoch": 1796189848.602942
+    "utc": "2026-12-03T05:39:23Z",
+    "taipei": "2026-12-03T13:39:23+08:00",
+    "epoch": 1796276363.460699
   }
 }

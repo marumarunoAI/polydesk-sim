@@ -1,0 +1,31 @@
+{
+  "slug": "ethereum-above-1900-on-december-9-2026",
+  "kind": "above",
+  "asset": "ETH",
+  "direction": "up",
+  "level": 1900.0,
+  "end_utc": "2026-12-09T17:00:00Z",
+  "fair_yes": 0.03058,
+  "model": "N(d2)",
+  "spot": 1620.52,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-03T05:39:08Z",
+    "taipei": "2026-12-03T13:39:08+08:00",
+    "epoch": 1796276348.574903
+  },
+  "sigma": 0.6533,
+  "sigma_source": "deribit_dvol (FOMC in window)",
+  "T_years": 0.017734,
+  "fomc_in_window": true,
+  "base_rate": 0.0423,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/ethereum-above-1900-on-december-9-2026.json",
+  "date_taipei": "2026-12-03",
+  "ts": {
+    "utc": "2026-12-03T05:39:08Z",
+    "taipei": "2026-12-03T13:39:08+08:00",
+    "epoch": 1796276348.784271
+  }
+}

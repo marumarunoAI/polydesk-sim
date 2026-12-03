@@ -7,25 +7,25 @@
   "end_utc": "2026-11-21T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 60044.33,
+  "spot": 57734.01,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-02T05:37:14Z",
-    "taipei": "2026-12-02T13:37:14+08:00",
-    "epoch": 1796189834.098934
+    "utc": "2026-12-03T05:39:07Z",
+    "taipei": "2026-12-03T13:39:07+08:00",
+    "epoch": 1796276347.832997
   },
-  "sigma": 0.5774312762984158,
+  "sigma": 0.5838908013205385,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
-  "base_rate": 0.021,
+  "base_rate": 0.003,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-64k-on-november-20-2026.json",
-  "date_taipei": "2026-12-02",
+  "date_taipei": "2026-12-03",
   "ts": {
-    "utc": "2026-12-02T05:37:32Z",
-    "taipei": "2026-12-02T13:37:32+08:00",
-    "epoch": 1796189852.884624
+    "utc": "2026-12-03T05:39:28Z",
+    "taipei": "2026-12-03T13:39:28+08:00",
+    "epoch": 1796276368.736586
   }
 }

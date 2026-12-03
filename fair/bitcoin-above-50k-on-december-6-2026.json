@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 50000.0,
   "end_utc": "2026-12-06T17:00:00Z",
-  "fair_yes": 0.997683,
+  "fair_yes": 0.993733,
   "model": "N(d2)",
-  "spot": 60044.33,
+  "spot": 57734.01,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-02T05:37:14Z",
-    "taipei": "2026-12-02T13:37:14+08:00",
-    "epoch": 1796189834.098934
+    "utc": "2026-12-03T05:39:07Z",
+    "taipei": "2026-12-03T13:39:07+08:00",
+    "epoch": 1796276347.832997
   },
-  "sigma": 0.5774312762984158,
+  "sigma": 0.5838908013205385,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.012258,
+  "T_years": 0.009515,
   "fomc_in_window": false,
-  "base_rate": 0.998,
-  "base_rate_samples": 995,
+  "base_rate": 0.996,
+  "base_rate_samples": 996,
   "inputs_unavailable": [],
   "blind_file": "blind/bitcoin-above-50k-on-december-6-2026.json",
-  "date_taipei": "2026-12-02",
+  "date_taipei": "2026-12-03",
   "ts": {
-    "utc": "2026-12-02T05:37:14Z",
-    "taipei": "2026-12-02T13:37:14+08:00",
-    "epoch": 1796189834.90842
+    "utc": "2026-12-03T05:39:08Z",
+    "taipei": "2026-12-03T13:39:08+08:00",
+    "epoch": 1796276348.674601
   }
 }

@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 4000.0,
   "end_utc": "2027-01-01T05:00:00Z",
-  "fair_yes": 0.0,
+  "fair_yes": 1e-06,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1673.25,
+  "spot": 1620.52,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-02T05:37:14Z",
-    "taipei": "2026-12-02T13:37:14+08:00",
-    "epoch": 1796189834.815791
+    "utc": "2026-12-03T05:39:08Z",
+    "taipei": "2026-12-03T13:39:08+08:00",
+    "epoch": 1796276348.574903
   },
-  "sigma": 0.5936,
+  "sigma": 0.6533,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.082121,
+  "T_years": 0.079378,
   "fomc_in_window": true,
   "base_rate": 0.0,
-  "base_rate_samples": 970,
+  "base_rate_samples": 971,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-reach-4000-by-december-31-2026.json",
-  "date_taipei": "2026-12-02",
+  "date_taipei": "2026-12-03",
   "ts": {
-    "utc": "2026-12-02T05:37:51Z",
-    "taipei": "2026-12-02T13:37:51+08:00",
-    "epoch": 1796189871.851212
+    "utc": "2026-12-03T05:39:49Z",
+    "taipei": "2026-12-03T13:39:49+08:00",
+    "epoch": 1796276389.159197
   }
 }
