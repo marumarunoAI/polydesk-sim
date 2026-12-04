@@ -7,25 +7,25 @@
   "end_utc": "2026-12-07T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 57734.01,
+  "spot": 51920.47,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-03T05:39:07Z",
-    "taipei": "2026-12-03T13:39:07+08:00",
-    "epoch": 1796276347.832997
+    "utc": "2026-12-04T05:46:20Z",
+    "taipei": "2026-12-04T13:46:20+08:00",
+    "epoch": 1796363180.242153
   },
-  "sigma": 0.5838908013205385,
+  "sigma": 0.661977127321664,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.010885,
+  "T_years": 0.008131,
   "fomc_in_window": false,
   "base_rate": 1.0,
-  "base_rate_samples": 996,
+  "base_rate_samples": 997,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-dip-to-58k-november-30-december-6-2026.json",
-  "date_taipei": "2026-12-03",
+  "date_taipei": "2026-12-04",
   "ts": {
-    "utc": "2026-12-03T05:39:20Z",
-    "taipei": "2026-12-03T13:39:20+08:00",
-    "epoch": 1796276360.640884
+    "utc": "2026-12-04T05:46:31Z",
+    "taipei": "2026-12-04T13:46:31+08:00",
+    "epoch": 1796363191.890251
   }
 }

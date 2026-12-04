@@ -1,0 +1,31 @@
+{
+  "slug": "will-ethereum-dip-to-1400-on-december-4-2026",
+  "kind": "reach",
+  "asset": "ETH",
+  "direction": "down",
+  "level": 1400.0,
+  "end_utc": "2026-12-05T05:00:00Z",
+  "fair_yes": 0.002752,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 1570.46,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-04T05:46:20Z",
+    "taipei": "2026-12-04T13:46:20+08:00",
+    "epoch": 1796363180.944481
+  },
+  "sigma": 0.7452088831460537,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.002652,
+  "fomc_in_window": false,
+  "base_rate": 0.015,
+  "base_rate_samples": 999,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-ethereum-dip-to-1400-on-december-4-2026.json",
+  "date_taipei": "2026-12-04",
+  "ts": {
+    "utc": "2026-12-04T05:46:47Z",
+    "taipei": "2026-12-04T13:46:47+08:00",
+    "epoch": 1796363207.57804
+  }
+}

@@ -7,25 +7,25 @@
   "end_utc": "2026-12-01T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1620.52,
+  "spot": 1570.46,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-03T05:39:08Z",
-    "taipei": "2026-12-03T13:39:08+08:00",
-    "epoch": 1796276348.574903
+    "utc": "2026-12-04T05:46:20Z",
+    "taipei": "2026-12-04T13:46:20+08:00",
+    "epoch": 1796363180.944481
   },
-  "sigma": 0.7055423822318656,
+  "sigma": 0.7452088831460537,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
-  "base_rate": 0.1191,
+  "base_rate": 0.032,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-reach-1700-in-november-2026-from-november-24.json",
-  "date_taipei": "2026-12-03",
+  "date_taipei": "2026-12-04",
   "ts": {
-    "utc": "2026-12-03T05:39:43Z",
-    "taipei": "2026-12-03T13:39:43+08:00",
-    "epoch": 1796276383.285276
+    "utc": "2026-12-04T05:46:52Z",
+    "taipei": "2026-12-04T13:46:52+08:00",
+    "epoch": 1796363212.408598
   }
 }

@@ -7,25 +7,25 @@
   "end_utc": "2027-01-01T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 57734.01,
+  "spot": 51920.47,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-03T05:39:07Z",
-    "taipei": "2026-12-03T13:39:07+08:00",
-    "epoch": 1796276347.832997
+    "utc": "2026-12-04T05:46:20Z",
+    "taipei": "2026-12-04T13:46:20+08:00",
+    "epoch": 1796363180.242153
   },
-  "sigma": 0.5516,
+  "sigma": 0.7834,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.079378,
+  "T_years": 0.076624,
   "fomc_in_window": true,
-  "base_rate": 0.9763,
-  "base_rate_samples": 971,
+  "base_rate": 1.0,
+  "base_rate_samples": 972,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-dip-to-57pt5k-in-december-2026.json",
-  "date_taipei": "2026-12-03",
+  "date_taipei": "2026-12-04",
   "ts": {
-    "utc": "2026-12-03T05:39:19Z",
-    "taipei": "2026-12-03T13:39:19+08:00",
-    "epoch": 1796276359.151821
+    "utc": "2026-12-04T05:46:30Z",
+    "taipei": "2026-12-04T13:46:30+08:00",
+    "epoch": 1796363190.627942
   }
 }
