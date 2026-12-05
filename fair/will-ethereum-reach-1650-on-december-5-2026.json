@@ -1,0 +1,31 @@
+{
+  "slug": "will-ethereum-reach-1650-on-december-5-2026",
+  "kind": "reach",
+  "asset": "ETH",
+  "direction": "up",
+  "level": 1650.0,
+  "end_utc": "2026-12-06T05:00:00Z",
+  "fair_yes": 8.1e-05,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 1406.57,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-05T05:46:40Z",
+    "taipei": "2026-12-05T13:46:40+08:00",
+    "epoch": 1796449600.145147
+  },
+  "sigma": 0.786346032444072,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.002651,
+  "fomc_in_window": false,
+  "base_rate": 0.003,
+  "base_rate_samples": 999,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-ethereum-reach-1650-on-december-5-2026.json",
+  "date_taipei": "2026-12-05",
+  "ts": {
+    "utc": "2026-12-05T05:47:35Z",
+    "taipei": "2026-12-05T13:47:35+08:00",
+    "epoch": 1796449655.485628
+  }
+}

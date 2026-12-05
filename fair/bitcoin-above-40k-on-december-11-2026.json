@@ -1,0 +1,31 @@
+{
+  "slug": "bitcoin-above-40k-on-december-11-2026",
+  "kind": "above",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 40000.0,
+  "end_utc": "2026-12-11T17:00:00Z",
+  "fair_yes": 0.766547,
+  "model": "N(d2)",
+  "spot": 44564.91,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-05T05:46:39Z",
+    "taipei": "2026-12-05T13:46:39+08:00",
+    "epoch": 1796449599.062818
+  },
+  "sigma": 1.0206,
+  "sigma_source": "deribit_dvol (FOMC in window)",
+  "T_years": 0.01772,
+  "fomc_in_window": true,
+  "base_rate": 0.9527,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/bitcoin-above-40k-on-december-11-2026.json",
+  "date_taipei": "2026-12-05",
+  "ts": {
+    "utc": "2026-12-05T05:46:40Z",
+    "taipei": "2026-12-05T13:46:40+08:00",
+    "epoch": 1796449600.252169
+  }
+}

@@ -7,25 +7,25 @@
   "end_utc": "2026-12-07T05:00:00Z",
   "fair_yes": 0.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 51920.47,
+  "spot": 44564.91,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-04T05:46:20Z",
-    "taipei": "2026-12-04T13:46:20+08:00",
-    "epoch": 1796363180.242153
+    "utc": "2026-12-05T05:46:39Z",
+    "taipei": "2026-12-05T13:46:39+08:00",
+    "epoch": 1796449599.062818
   },
-  "sigma": 0.661977127321664,
+  "sigma": 0.7079545683713274,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.008131,
+  "T_years": 0.005391,
   "fomc_in_window": false,
   "base_rate": 0.0,
-  "base_rate_samples": 997,
+  "base_rate_samples": 998,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-72k-november-30-december-6-2026.json",
-  "date_taipei": "2026-12-04",
+  "date_taipei": "2026-12-05",
   "ts": {
-    "utc": "2026-12-04T05:46:39Z",
-    "taipei": "2026-12-04T13:46:39+08:00",
-    "epoch": 1796363199.778695
+    "utc": "2026-12-05T05:47:13Z",
+    "taipei": "2026-12-05T13:47:13+08:00",
+    "epoch": 1796449633.265987
   }
 }
