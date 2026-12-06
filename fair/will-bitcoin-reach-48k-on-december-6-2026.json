@@ -1,0 +1,31 @@
+{
+  "slug": "will-bitcoin-reach-48k-on-december-6-2026",
+  "kind": "reach",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 48000.0,
+  "end_utc": "2026-12-07T05:00:00Z",
+  "fair_yes": 0.021367,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 43891.27,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-06T05:40:03Z",
+    "taipei": "2026-12-06T13:40:03+08:00",
+    "epoch": 1796535603.051582
+  },
+  "sigma": 0.7533889080560774,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.002664,
+  "fomc_in_window": false,
+  "base_rate": 0.007,
+  "base_rate_samples": 999,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-bitcoin-reach-48k-on-december-6-2026.json",
+  "date_taipei": "2026-12-06",
+  "ts": {
+    "utc": "2026-12-06T05:40:41Z",
+    "taipei": "2026-12-06T13:40:41+08:00",
+    "epoch": 1796535641.201036
+  }
+}

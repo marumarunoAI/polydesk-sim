@@ -1,0 +1,31 @@
+{
+  "slug": "ethereum-above-900-on-december-12-2026",
+  "kind": "above",
+  "asset": "ETH",
+  "direction": "up",
+  "level": 900.0,
+  "end_utc": "2026-12-12T17:00:00Z",
+  "fair_yes": 0.999796,
+  "model": "N(d2)",
+  "spot": 1385.42,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-06T05:40:04Z",
+    "taipei": "2026-12-06T13:40:04+08:00",
+    "epoch": 1796535604.434129
+  },
+  "sigma": 0.9011,
+  "sigma_source": "deribit_dvol (FOMC in window)",
+  "T_years": 0.017732,
+  "fomc_in_window": true,
+  "base_rate": 0.999,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/ethereum-above-900-on-december-12-2026.json",
+  "date_taipei": "2026-12-06",
+  "ts": {
+    "utc": "2026-12-06T05:40:04Z",
+    "taipei": "2026-12-06T13:40:04+08:00",
+    "epoch": 1796535604.707044
+  }
+}

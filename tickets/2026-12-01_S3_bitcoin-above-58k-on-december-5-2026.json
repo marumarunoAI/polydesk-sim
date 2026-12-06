@@ -82,7 +82,7 @@
   },
   "queue_ahead": 0.0,
   "initial_queue": 6.85,
-  "status": "filled",
+  "status": "settled",
   "filled_shares": 27.1818,
   "fill_cost": 5.979996,
   "fee_paid": 0.0,
@@ -104,5 +104,9 @@
         "trades_at_limit_after_queue": 13.932049000000001
       }
     }
-  ]
+  ],
+  "exited_shares": 27.1818,
+  "result": 0,
+  "pnl": 8.97,
+  "settled_date_taipei": "2026-12-06"
 }
