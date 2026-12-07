@@ -1,0 +1,31 @@
+{
+  "slug": "bitcoin-above-56k-on-december-13-2026",
+  "kind": "above",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 56000.0,
+  "end_utc": "2026-12-13T17:00:00Z",
+  "fair_yes": 0.049314,
+  "model": "N(d2)",
+  "spot": 47655.93,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-07T05:39:22Z",
+    "taipei": "2026-12-07T13:39:22+08:00",
+    "epoch": 1796621962.797319
+  },
+  "sigma": 0.7567,
+  "sigma_source": "deribit_dvol (FOMC in window)",
+  "T_years": 0.017733,
+  "fomc_in_window": true,
+  "base_rate": 0.0101,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/bitcoin-above-56k-on-december-13-2026.json",
+  "date_taipei": "2026-12-07",
+  "ts": {
+    "utc": "2026-12-07T05:39:24Z",
+    "taipei": "2026-12-07T13:39:24+08:00",
+    "epoch": 1796621964.126441
+  }
+}

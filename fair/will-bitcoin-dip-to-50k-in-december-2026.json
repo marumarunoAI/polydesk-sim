@@ -7,25 +7,25 @@
   "end_utc": "2027-01-01T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 43891.27,
+  "spot": 47655.93,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-06T05:40:03Z",
-    "taipei": "2026-12-06T13:40:03+08:00",
-    "epoch": 1796535603.051582
+    "utc": "2026-12-07T05:39:22Z",
+    "taipei": "2026-12-07T13:39:22+08:00",
+    "epoch": 1796621962.797319
   },
-  "sigma": 0.9365000000000001,
+  "sigma": 0.7567,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.071157,
+  "T_years": 0.068418,
   "fomc_in_window": true,
   "base_rate": 1.0,
-  "base_rate_samples": 974,
+  "base_rate_samples": 975,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-dip-to-50k-in-december-2026.json",
-  "date_taipei": "2026-12-06",
+  "date_taipei": "2026-12-07",
   "ts": {
-    "utc": "2026-12-06T05:40:18Z",
-    "taipei": "2026-12-06T13:40:18+08:00",
-    "epoch": 1796535618.280245
+    "utc": "2026-12-07T05:39:35Z",
+    "taipei": "2026-12-07T13:39:35+08:00",
+    "epoch": 1796621975.909104
   }
 }
