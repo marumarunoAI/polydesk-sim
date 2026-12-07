@@ -48,7 +48,10 @@ def exposure_and_pnl(rows_by_slug):
     """由 tickets 算目前曝險（持有 + 掛單中）與當日損益（今日已實現 + 未實現按 mid）。
     出場單不算曝險；已賣出的部分不再算持有，其出場收入計入已實現。"""
     import glob
-    exp = {"by_market": collections.Counter(), "by_asset_barrier": collections.Counter()}
+    # held_* / pending_* 只供診斷輸出，size_order 不讀這兩個鍵（上限判斷仍用 by_market / by_asset_barrier 的合計）
+    exp = {"by_market": collections.Counter(), "by_asset_barrier": collections.Counter(),
+           "held_by_asset": collections.Counter(), "pending_by_asset": collections.Counter(),
+           "stale_pending": []}
     day = today_tpe()
     pnl = 0.0
     exits = {}
@@ -72,6 +75,10 @@ def exposure_and_pnl(rows_by_slug):
         live = held * avg + pending
         exp["by_market"][t["slug"]] += live
         exp["by_asset_barrier"][t["asset"]] += live
+        exp["held_by_asset"][t["asset"]] += held * avg
+        exp["pending_by_asset"][t["asset"]] += pending
+        if pending > 0 and t.get("cancel_at_epoch") and now_utc().timestamp() >= t["cancel_at_epoch"]:
+            exp["stale_pending"].append((t["id"], t["asset"], pending))
         if x:
             for f in x["fills"]:
                 if f["at"]["taipei"][:10] == day:
@@ -81,6 +88,37 @@ def exposure_and_pnl(rows_by_slug):
             m = mid if t["outcome"] == "YES" else 1 - mid
             pnl += held * m - held * avg
     return exp, pnl
+
+
+def exposure_breakdown_lines(exposure):
+    """純診斷：把各資產曝險拆成「持有」與「未成交掛單」。不影響上限判斷與任何決策。"""
+    total = exposure.get("by_asset_barrier", {})
+    held = exposure.get("held_by_asset", {})
+    pend = exposure.get("pending_by_asset", {})
+    cap = risk_gate.MAX_ASSET_BARRIERS * risk_gate.BANKROLL
+    lines = []
+    for a in sorted(set(total) | set(held) | set(pend)):
+        h, p_, tot = held.get(a, 0.0), pend.get(a, 0.0), total.get(a, 0.0)
+        note = "（已達上限）" if tot >= cap - 1e-9 else ""
+        lines.append(f"[risk] 曝險 {a}：持有 {h:.2f} + 未成交掛單 {p_:.2f} = {tot:.2f} / 上限 {cap:.2f} USD{note}")
+    for tid, a, p_ in exposure.get("stale_pending", []):
+        lines.append(f"[risk] 已過撤單時間但狀態仍是 open/partial 的掛單：{tid}（{a}，{p_:.2f} USD）"
+                     "— 下次檢查成交時才會撤單或記錄成交")
+    return lines
+
+
+def missing_prev_day_warning(day=None):
+    """純診斷：journal 有紀錄、但前一個台北日沒有任何列 → 可能漏跑。不補跑、不回填。"""
+    import datetime
+    day = day or today_tpe()
+    prev = (datetime.date.fromisoformat(day) - datetime.timedelta(days=1)).isoformat()
+    days = {r.get("date_taipei") for r in journal.load()}
+    days.discard(None)
+    if not days or prev in days:
+        return None
+    last = max(d for d in days if d < day) if any(d < day for d in days) else None
+    tail = f"（journal 最近一次是 {last}）" if last else ""
+    return f"[warn] 前一日 {prev} 沒有 journal 紀錄，可能漏跑{tail}；不補跑、不回填（當時價格是時間點資料）"
 
 
 def stage(name, fn, default):
@@ -194,6 +232,9 @@ def _run(hl_liq_ref=0):
     t0 = now_utc()
     day = today_tpe(t0)
     print(f"== run_day {day}（台北）開始 {stamp(t0)['taipei']}")
+    warn = stage("journal-check", lambda: missing_prev_day_warning(day), None)
+    if warn:
+        print(warn)
 
     n_settled = stage("settle", settle.run, 0)
     print(f"[settle] 回填結算 {n_settled} 列")
@@ -241,6 +282,8 @@ def _run(hl_liq_ref=0):
     exposure, day_pnl = stage("risk", lambda: exposure_and_pnl(rows), ({"by_market": collections.Counter(), "by_asset_barrier": collections.Counter()}, 0.0))
     halted = risk_gate.check_daily_loss(day_pnl, day)
     print(f"[risk] 當日損益 {day_pnl:.2f} USD  停機={halted}")
+    for line in exposure_breakdown_lines(exposure):
+        print(line)
 
     mirrors = st.mirror_pairs(list(rows.values()))
     now = now_utc()

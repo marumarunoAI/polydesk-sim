@@ -98,3 +98,8 @@ python -m unittest discover -s tests
 - `run_day.py` 結束前自動重算 `journal/brier_all.md`（以前要手動跑 `brier.py`，報表常落後 journal）。只是報表，不影響決策與規則。
 - S2 的備註不再寫「觸發停用規則（S1/S3）」：依 DESK_RULES，S2 停用條件是「單筆虧損大於本策略三個月累積收益」，不是 Brier。S1/S3 備註不變。
 - 測試：`python -m pytest -q tests`（或 `python -m unittest discover -s tests`）。
+
+## 純診斷輸出（2026-12-08，P1 / M1）
+- `[risk] 曝險 <資產>：持有 x + 未成交掛單 y = 合計 / 上限`：把曝險拆成已成交持有與未成交掛單兩個數字。上限判斷仍用兩者合計，邏輯不變。已過撤單時間但狀態仍是 open/partial 的掛單會另外列出。
+- `[warn] 前一日 YYYY-MM-DD 沒有 journal 紀錄，可能漏跑`：run_day 開始時檢查 journal 有沒有前一個台北日的列（例如 11/24 漏跑）。只警告，不補跑、不回填。
+- 背景與其他選項見 `docs/proposal_s3_exposure_and_missed_run.md`。
