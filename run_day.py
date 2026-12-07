@@ -9,6 +9,7 @@ import sys
 
 from common import DIRS, ROOT, UNAVAILABLE, now_utc, read_json, stamp, today_tpe
 import blind
+import brier
 import board
 import evidence
 import exits
@@ -330,6 +331,8 @@ def _run(hl_liq_ref=0):
         print(f"  SKIP {s} ×{n}: {why}")
     flags = [k for k, v in mirrors.items() if v["flag"]]
     print(f"[mirror] 配對 {len(mirrors)} 組，比值超出 1.6–2.4 的 {len(flags)} 組")
+    # journal/brier_all.md 以前要手動跑 brier.py 才更新，常落後 journal；這裡在 commit 前自動重算（只是報表，不影響決策）
+    stage("brier", brier.write_summary, None)
     print(f"== 完成 {stamp()['taipei']}")
 
 

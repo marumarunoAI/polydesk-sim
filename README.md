@@ -12,7 +12,7 @@ pip install requests          # 其餘只用標準函式庫，Python 3.10+
 python run_day.py             # 跑完一天（交易員每天台北 13:30 手動執行）
 python run_day.py --dry-run   # 完整跑一遍但不動真實 fair/tickets/journal（複製到暫存資料夾，結束即刪）
 python run_day.py --outdir D  # 全部輸出改放資料夾 D
-python brier.py [2026-W47]    # 每週彙總（不帶參數＝全部）
+python brier.py [2026-W47]    # 每週彙總（不帶參數＝全部）；run_day 結束前也會自動重算 journal/brier_all.md（2026-12-08 起）
 python -m unittest discover -s tests
 ```
 單獨步驟：`python board.py`（掃市場＋訂單簿）、`python evidence.py`、`python settle.py`。
@@ -93,3 +93,8 @@ python -m unittest discover -s tests
 - `python run_day.py` 跑完會自己 commit 這三個資料夾並 push main，訊息固定為 `run_day YYYY-MM-DD`（台北日期）；沒有變化就不產生空 commit；push 失敗只印一行 `[git] 警告`，不中斷、本機 commit 保留。
 - `--dry-run` 和 `--outdir` 一律不 commit 到 repo。
 - **不要在正式工作目錄跑 `git clean -fdx`**（也不要 `git clean -x`／`git stash -u` 之類會清掉未追蹤檔的指令）：它會刪掉還沒 commit 的 `blind/`、`board/`、`evidence/` 快照與正在跑的驗證暫存，曾經因此讓背景驗證程序中途崩潰。要清理請在另一份 clone 裡做。
+
+## Brier 報表備註（2026-12-08）
+- `run_day.py` 結束前自動重算 `journal/brier_all.md`（以前要手動跑 `brier.py`，報表常落後 journal）。只是報表，不影響決策與規則。
+- S2 的備註不再寫「觸發停用規則（S1/S3）」：依 DESK_RULES，S2 停用條件是「單筆虧損大於本策略三個月累積收益」，不是 Brier。S1/S3 備註不變。
+- 測試：`python -m pytest -q tests`（或 `python -m unittest discover -s tests`）。

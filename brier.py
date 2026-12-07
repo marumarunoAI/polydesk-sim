@@ -38,6 +38,8 @@ def summarize(rows, week=None):
         bm = sum(s["bm"]) / len(s["bm"]) if s["bm"] else None
         if s["settled"] < MIN_SAMPLE:
             note = f"樣本不足（已結算 {s['settled']} < {MIN_SAMPLE}）"
+        elif k == "S2":  # DESK_RULES：S2 停用條件是「單筆虧損大於本策略三個月累積收益」，不是 Brier
+            note = ("desk Brier 不優於市場" if bd >= bm else "desk 優於市場") + "（S2 停用條件不是 Brier，見 DESK_RULES）"
         elif bd >= bm:
             note = "desk Brier 不優於市場 → 觸發停用規則（S1/S3）"
         else:
@@ -58,14 +60,18 @@ def fmt(rows):
     return "\n".join(lines)
 
 
-def main(argv):
+def write_summary(week=None):
+    """寫 journal/brier_all.md（或 weekly_<week>.md），回傳內容。"""
     rows = journal.load()
-    week = argv[1] if len(argv) > 1 else None
     text = f"# Brier 彙總 {week or '全部'}\n\n" + fmt(summarize(rows, week)) + "\n"
     name = f"weekly_{week}.md" if week else "brier_all.md"
     with open(os.path.join(DIRS["journal"], name), "w", encoding="utf-8") as fh:
         fh.write(text)
-    print(text)
+    return text
+
+
+def main(argv):
+    print(write_summary(argv[1] if len(argv) > 1 else None))
 
 
 if __name__ == "__main__":
