@@ -7,25 +7,25 @@
   "end_utc": "2027-01-01T05:00:00Z",
   "fair_yes": 0.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47377.82,
+  "spot": 47655.2,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-08T05:43:13Z",
-    "taipei": "2026-12-08T13:43:13+08:00",
-    "epoch": 1796708593.717093
+    "utc": "2026-12-09T05:46:52Z",
+    "taipei": "2026-12-09T13:46:52+08:00",
+    "epoch": 1796795212.093474
   },
-  "sigma": 0.7737,
+  "sigma": 0.747,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.065671,
+  "T_years": 0.062925,
   "fomc_in_window": true,
   "base_rate": 0.0,
-  "base_rate_samples": 976,
+  "base_rate_samples": 977,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-160000-by-december-31-2026-934-934-164.json",
-  "date_taipei": "2026-12-08",
+  "date_taipei": "2026-12-09",
   "ts": {
-    "utc": "2026-12-08T05:43:44Z",
-    "taipei": "2026-12-08T13:43:44+08:00",
-    "epoch": 1796708624.182527
+    "utc": "2026-12-09T05:47:25Z",
+    "taipei": "2026-12-09T13:47:25+08:00",
+    "epoch": 1796795245.179598
   }
 }

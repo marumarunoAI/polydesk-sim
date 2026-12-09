@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 150000.0,
   "end_utc": "2027-07-01T04:00:00Z",
-  "fair_yes": 0.046817,
+  "fair_yes": 0.040013,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47377.82,
+  "spot": 47655.2,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-08T05:43:13Z",
-    "taipei": "2026-12-08T13:43:13+08:00",
-    "epoch": 1796708593.717093
+    "utc": "2026-12-09T05:46:52Z",
+    "taipei": "2026-12-09T13:46:52+08:00",
+    "epoch": 1796795212.093474
   },
-  "sigma": 0.7737,
+  "sigma": 0.747,
   "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.561448,
+  "T_years": 0.558701,
   "fomc_in_window": true,
   "base_rate": 0.0,
-  "base_rate_samples": 795,
+  "base_rate_samples": 796,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-hit-150k-by-june-30-2027.json",
-  "date_taipei": "2026-12-08",
+  "date_taipei": "2026-12-09",
   "ts": {
-    "utc": "2026-12-08T05:43:43Z",
-    "taipei": "2026-12-08T13:43:43+08:00",
-    "epoch": 1796708623.35858
+    "utc": "2026-12-09T05:47:24Z",
+    "taipei": "2026-12-09T13:47:24+08:00",
+    "epoch": 1796795244.299859
   }
 }
