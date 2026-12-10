@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 77500.0,
   "end_utc": "2027-01-01T05:00:00Z",
-  "fair_yes": 0.009455,
+  "fair_yes": 0.018525,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47655.2,
+  "spot": 48620.48,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-09T05:46:52Z",
-    "taipei": "2026-12-09T13:46:52+08:00",
-    "epoch": 1796795212.093474
+    "utc": "2026-12-10T05:41:02Z",
+    "taipei": "2026-12-10T13:41:02+08:00",
+    "epoch": 1796881262.327381
   },
-  "sigma": 0.747,
-  "sigma_source": "deribit_dvol (FOMC in window)",
-  "T_years": 0.062925,
-  "fomc_in_window": true,
+  "sigma": 0.806929617637684,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.060196,
+  "fomc_in_window": false,
   "base_rate": 0.0,
-  "base_rate_samples": 977,
+  "base_rate_samples": 978,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-77pt5k-in-december-2026.json",
-  "date_taipei": "2026-12-09",
+  "date_taipei": "2026-12-10",
   "ts": {
-    "utc": "2026-12-09T05:47:34Z",
-    "taipei": "2026-12-09T13:47:34+08:00",
-    "epoch": 1796795254.8768
+    "utc": "2026-12-10T05:41:59Z",
+    "taipei": "2026-12-10T13:41:59+08:00",
+    "epoch": 1796881319.960377
   }
 }

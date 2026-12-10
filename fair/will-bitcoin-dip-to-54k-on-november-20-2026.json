@@ -7,14 +7,14 @@
   "end_utc": "2026-11-21T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47655.2,
+  "spot": 48620.48,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-09T05:46:52Z",
-    "taipei": "2026-12-09T13:46:52+08:00",
-    "epoch": 1796795212.093474
+    "utc": "2026-12-10T05:41:02Z",
+    "taipei": "2026-12-10T13:41:02+08:00",
+    "epoch": 1796881262.327381
   },
-  "sigma": 0.7934397782577822,
+  "sigma": 0.806929617637684,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
@@ -22,10 +22,10 @@
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-dip-to-54k-on-november-20-2026.json",
-  "date_taipei": "2026-12-09",
+  "date_taipei": "2026-12-10",
   "ts": {
-    "utc": "2026-12-09T05:47:14Z",
-    "taipei": "2026-12-09T13:47:14+08:00",
-    "epoch": 1796795234.107874
+    "utc": "2026-12-10T05:41:33Z",
+    "taipei": "2026-12-10T13:41:33+08:00",
+    "epoch": 1796881293.2901
   }
 }

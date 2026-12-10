@@ -1,0 +1,31 @@
+{
+  "slug": "will-bitcoin-reach-52k-on-december-10-2026",
+  "kind": "reach",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 52000.0,
+  "end_utc": "2026-12-11T05:00:00Z",
+  "fair_yes": 0.106495,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 48620.48,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-10T05:41:02Z",
+    "taipei": "2026-12-10T13:41:02+08:00",
+    "epoch": 1796881262.327381
+  },
+  "sigma": 0.806929617637684,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.002662,
+  "fomc_in_window": false,
+  "base_rate": 0.022,
+  "base_rate_samples": 999,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-bitcoin-reach-52k-on-december-10-2026.json",
+  "date_taipei": "2026-12-10",
+  "ts": {
+    "utc": "2026-12-10T05:41:49Z",
+    "taipei": "2026-12-10T13:41:49+08:00",
+    "epoch": 1796881309.333429
+  }
+}

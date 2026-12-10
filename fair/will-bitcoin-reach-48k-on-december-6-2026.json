@@ -7,25 +7,25 @@
   "end_utc": "2026-12-07T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47655.2,
+  "spot": 48620.48,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-09T05:46:52Z",
-    "taipei": "2026-12-09T13:46:52+08:00",
-    "epoch": 1796795212.093474
+    "utc": "2026-12-10T05:41:02Z",
+    "taipei": "2026-12-10T13:41:02+08:00",
+    "epoch": 1796881262.327381
   },
-  "sigma": 0.7934397782577822,
+  "sigma": 0.806929617637684,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
-  "base_rate": 0.6867,
+  "base_rate": 1.0,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-48k-on-december-6-2026.json",
-  "date_taipei": "2026-12-09",
+  "date_taipei": "2026-12-10",
   "ts": {
-    "utc": "2026-12-09T05:47:26Z",
-    "taipei": "2026-12-09T13:47:26+08:00",
-    "epoch": 1796795246.625074
+    "utc": "2026-12-10T05:41:49Z",
+    "taipei": "2026-12-10T13:41:49+08:00",
+    "epoch": 1796881309.316813
   }
 }
