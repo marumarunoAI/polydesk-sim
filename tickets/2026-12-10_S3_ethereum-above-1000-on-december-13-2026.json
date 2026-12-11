@@ -20,7 +20,7 @@
   "cancel_at_epoch": 1797181200.0,
   "is_test": false,
   "seen_trades": {},
-  "queue_ahead": 0,
+  "queue_ahead": 0.0,
   "initial_queue": 0,
   "status": "open",
   "filled_shares": 0.0,
@@ -29,6 +29,6 @@
   "fee_rate_maker": 0.0,
   "fee_source": "https://docs.polymarket.com/programs/fee-and-rebate-changes-november-2026",
   "maker_rebate_rate": 0.0,
-  "last_checked_epoch": null,
+  "last_checked_epoch": 1796968299.453899,
   "fills": []
 }

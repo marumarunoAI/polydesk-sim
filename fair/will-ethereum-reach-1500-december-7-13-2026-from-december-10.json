@@ -1,0 +1,31 @@
+{
+  "slug": "will-ethereum-reach-1500-december-7-13-2026-from-december-10",
+  "kind": "reach",
+  "asset": "ETH",
+  "direction": "up",
+  "level": 1500.0,
+  "end_utc": "2026-12-14T05:00:00Z",
+  "fair_yes": 0.636344,
+  "model": "touch=2N(-|ln(X/S)|/(σ√T))",
+  "spot": 1445.81,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-11T05:49:36Z",
+    "taipei": "2026-12-11T13:49:36+08:00",
+    "epoch": 1796968176.879318
+  },
+  "sigma": 0.8633597323257525,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.008125,
+  "fomc_in_window": false,
+  "base_rate": 0.4463,
+  "base_rate_samples": 997,
+  "inputs_unavailable": [],
+  "blind_file": "blind/will-ethereum-reach-1500-december-7-13-2026-from-december-10.json",
+  "date_taipei": "2026-12-11",
+  "ts": {
+    "utc": "2026-12-11T05:51:08Z",
+    "taipei": "2026-12-11T13:51:08+08:00",
+    "epoch": 1796968268.928633
+  }
+}
