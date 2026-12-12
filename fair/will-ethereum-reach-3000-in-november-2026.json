@@ -7,14 +7,14 @@
   "end_utc": "2026-12-01T05:00:00Z",
   "fair_yes": 0.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1445.81,
+  "spot": 1459.89,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-11T05:49:36Z",
-    "taipei": "2026-12-11T13:49:36+08:00",
-    "epoch": 1796968176.879318
+    "utc": "2026-12-12T05:38:54Z",
+    "taipei": "2026-12-12T13:38:54+08:00",
+    "epoch": 1797053934.239234
   },
-  "sigma": 0.8633597323257525,
+  "sigma": 0.8687976927342804,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
@@ -22,10 +22,10 @@
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-reach-3000-in-november-2026.json",
-  "date_taipei": "2026-12-11",
+  "date_taipei": "2026-12-12",
   "ts": {
-    "utc": "2026-12-11T05:51:25Z",
-    "taipei": "2026-12-11T13:51:25+08:00",
-    "epoch": 1796968285.383003
+    "utc": "2026-12-12T05:40:27Z",
+    "taipei": "2026-12-12T13:40:27+08:00",
+    "epoch": 1797054027.313606
   }
 }
