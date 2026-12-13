@@ -7,25 +7,25 @@
   "end_utc": "2026-12-07T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1459.89,
+  "spot": 1488.28,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-12T05:38:54Z",
-    "taipei": "2026-12-12T13:38:54+08:00",
-    "epoch": 1797053934.239234
+    "utc": "2026-12-13T05:42:10Z",
+    "taipei": "2026-12-13T13:42:10+08:00",
+    "epoch": 1797140530.975303
   },
-  "sigma": 0.8687976927342804,
+  "sigma": 0.8610128790395605,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
-  "base_rate": 0.3173,
+  "base_rate": 0.7598,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-reach-1500-november-30-december-6-2026.json",
-  "date_taipei": "2026-12-12",
+  "date_taipei": "2026-12-13",
   "ts": {
-    "utc": "2026-12-12T05:40:13Z",
-    "taipei": "2026-12-12T13:40:13+08:00",
-    "epoch": 1797054013.365849
+    "utc": "2026-12-13T05:43:29Z",
+    "taipei": "2026-12-13T13:43:29+08:00",
+    "epoch": 1797140609.322197
   }
 }

@@ -5,27 +5,27 @@
   "direction": "down",
   "level": 25000.0,
   "end_utc": "2027-01-01T05:00:00Z",
-  "fair_yes": 0.000778,
+  "fair_yes": 0.000349,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47538.8,
+  "spot": 48499.99,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-12T05:38:53Z",
-    "taipei": "2026-12-12T13:38:53+08:00",
-    "epoch": 1797053933.199218
+    "utc": "2026-12-13T05:42:09Z",
+    "taipei": "2026-12-13T13:42:09+08:00",
+    "epoch": 1797140529.932227
   },
-  "sigma": 0.8175738638207065,
+  "sigma": 0.8129168817412579,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.054721,
+  "T_years": 0.051975,
   "fomc_in_window": false,
   "base_rate": 0.0,
-  "base_rate_samples": 980,
+  "base_rate_samples": 981,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244.json",
-  "date_taipei": "2026-12-12",
+  "date_taipei": "2026-12-13",
   "ts": {
-    "utc": "2026-12-12T05:38:56Z",
-    "taipei": "2026-12-12T13:38:56+08:00",
-    "epoch": 1797053936.973666
+    "utc": "2026-12-13T05:42:13Z",
+    "taipei": "2026-12-13T13:42:13+08:00",
+    "epoch": 1797140533.899041
   }
 }

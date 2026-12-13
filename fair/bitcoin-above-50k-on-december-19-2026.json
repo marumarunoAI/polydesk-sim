@@ -1,0 +1,31 @@
+{
+  "slug": "bitcoin-above-50k-on-december-19-2026",
+  "kind": "above",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 50000.0,
+  "end_utc": "2026-12-19T17:00:00Z",
+  "fair_yes": 0.368612,
+  "model": "N(d2)",
+  "spot": 48499.99,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-13T05:42:09Z",
+    "taipei": "2026-12-13T13:42:09+08:00",
+    "epoch": 1797140529.932227
+  },
+  "sigma": 0.8129168817412579,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.017728,
+  "fomc_in_window": false,
+  "base_rate": 0.2689,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/bitcoin-above-50k-on-december-19-2026.json",
+  "date_taipei": "2026-12-13",
+  "ts": {
+    "utc": "2026-12-13T05:42:11Z",
+    "taipei": "2026-12-13T13:42:11+08:00",
+    "epoch": 1797140531.092927
+  }
+}

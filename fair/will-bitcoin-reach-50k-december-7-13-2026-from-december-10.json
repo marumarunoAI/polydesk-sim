@@ -5,27 +5,27 @@
   "direction": "up",
   "level": 50000.0,
   "end_utc": "2026-12-14T05:00:00Z",
-  "fair_yes": 0.401054,
+  "fair_yes": 0.467497,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 47538.8,
+  "spot": 48499.99,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-12T05:38:53Z",
-    "taipei": "2026-12-12T13:38:53+08:00",
-    "epoch": 1797053933.199218
+    "utc": "2026-12-13T05:42:09Z",
+    "taipei": "2026-12-13T13:42:09+08:00",
+    "epoch": 1797140529.932227
   },
-  "sigma": 0.8175738638207065,
+  "sigma": 0.8129168817412579,
   "sigma_source": "binance_realized_1h_30d",
-  "T_years": 0.005406,
+  "T_years": 0.00266,
   "fomc_in_window": false,
-  "base_rate": 0.1112,
-  "base_rate_samples": 998,
+  "base_rate": 0.1602,
+  "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-bitcoin-reach-50k-december-7-13-2026-from-december-10.json",
-  "date_taipei": "2026-12-12",
+  "date_taipei": "2026-12-13",
   "ts": {
-    "utc": "2026-12-12T05:39:32Z",
-    "taipei": "2026-12-12T13:39:32+08:00",
-    "epoch": 1797053972.934239
+    "utc": "2026-12-13T05:42:49Z",
+    "taipei": "2026-12-13T13:42:49+08:00",
+    "epoch": 1797140569.821389
   }
 }
