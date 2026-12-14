@@ -7,25 +7,25 @@
   "end_utc": "2026-12-01T17:00:00Z",
   "fair_yes": 0.0,
   "model": "N(d2)",
-  "spot": 1488.28,
+  "spot": 1475.12,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-13T05:42:10Z",
-    "taipei": "2026-12-13T13:42:10+08:00",
-    "epoch": 1797140530.975303
+    "utc": "2026-12-14T05:45:59Z",
+    "taipei": "2026-12-14T13:45:59+08:00",
+    "epoch": 1797227159.977753
   },
-  "sigma": 0.8610128790395605,
+  "sigma": 0.8607680795488316,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
-  "base_rate": 0.3433,
+  "base_rate": 0.2312,
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/ethereum-above-1500-on-december-1-2026.json",
-  "date_taipei": "2026-12-13",
+  "date_taipei": "2026-12-14",
   "ts": {
-    "utc": "2026-12-13T05:42:11Z",
-    "taipei": "2026-12-13T13:42:11+08:00",
-    "epoch": 1797140531.23123
+    "utc": "2026-12-14T05:46:00Z",
+    "taipei": "2026-12-14T13:46:00+08:00",
+    "epoch": 1797227160.261611
   }
 }

@@ -53,13 +53,17 @@
   },
   "queue_ahead": 0.0,
   "initial_queue": 0,
-  "status": "cancelled",
+  "status": "settled",
   "filled_shares": 0.0,
   "fill_cost": 0.0,
   "fee_paid": 0.0,
   "fee_rate_maker": 0.0,
   "fee_source": "https://docs.polymarket.com/programs/fee-and-rebate-changes-november-2026",
   "maker_rebate_rate": 0.0,
-  "last_checked_epoch": 1797140708.418366,
-  "fills": []
+  "last_checked_epoch": 1797227153.239747,
+  "fills": [],
+  "exited_shares": 0.0,
+  "result": 0,
+  "pnl": 0.0,
+  "settled_date_taipei": "2026-12-14"
 }

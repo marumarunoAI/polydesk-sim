@@ -1,0 +1,31 @@
+{
+  "slug": "bitcoin-above-42k-on-december-20-2026",
+  "kind": "above",
+  "asset": "BTC",
+  "direction": "up",
+  "level": 42000.0,
+  "end_utc": "2026-12-20T17:00:00Z",
+  "fair_yes": 0.854773,
+  "model": "N(d2)",
+  "spot": 47370.27,
+  "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT (1h×720, 1d×1000) + ticker/price",
+  "spot_ts": {
+    "utc": "2026-12-14T05:45:58Z",
+    "taipei": "2026-12-14T13:45:58+08:00",
+    "epoch": 1797227158.998972
+  },
+  "sigma": 0.8133880783440464,
+  "sigma_source": "binance_realized_1h_30d",
+  "T_years": 0.017721,
+  "fomc_in_window": false,
+  "base_rate": 0.9597,
+  "base_rate_samples": 993,
+  "inputs_unavailable": [],
+  "blind_file": "blind/bitcoin-above-42k-on-december-20-2026.json",
+  "date_taipei": "2026-12-14",
+  "ts": {
+    "utc": "2026-12-14T05:46:00Z",
+    "taipei": "2026-12-14T13:46:00+08:00",
+    "epoch": 1797227160.095154
+  }
+}

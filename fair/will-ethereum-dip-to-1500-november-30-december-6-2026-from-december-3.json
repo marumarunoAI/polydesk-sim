@@ -7,14 +7,14 @@
   "end_utc": "2026-12-07T05:00:00Z",
   "fair_yes": 1.0,
   "model": "touch=2N(-|ln(X/S)|/(σ√T))",
-  "spot": 1488.28,
+  "spot": 1475.12,
   "spot_source": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT (1h×720, 1d×1000) + ticker/price",
   "spot_ts": {
-    "utc": "2026-12-13T05:42:10Z",
-    "taipei": "2026-12-13T13:42:10+08:00",
-    "epoch": 1797140530.975303
+    "utc": "2026-12-14T05:45:59Z",
+    "taipei": "2026-12-14T13:45:59+08:00",
+    "epoch": 1797227159.977753
   },
-  "sigma": 0.8610128790395605,
+  "sigma": 0.8607680795488316,
   "sigma_source": "binance_realized_1h_30d",
   "T_years": 0.0,
   "fomc_in_window": false,
@@ -22,10 +22,10 @@
   "base_rate_samples": 999,
   "inputs_unavailable": [],
   "blind_file": "blind/will-ethereum-dip-to-1500-november-30-december-6-2026-from-december-3.json",
-  "date_taipei": "2026-12-13",
+  "date_taipei": "2026-12-14",
   "ts": {
-    "utc": "2026-12-13T05:43:22Z",
-    "taipei": "2026-12-13T13:43:22+08:00",
-    "epoch": 1797140602.330898
+    "utc": "2026-12-14T05:47:00Z",
+    "taipei": "2026-12-14T13:47:00+08:00",
+    "epoch": 1797227220.675436
   }
 }
